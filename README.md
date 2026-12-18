@@ -56,7 +56,18 @@ Create appropriate DAX measures or calculated columns wherever required for the 
 
 
 **Output**
-<img width="1047" height="572" alt="image" src="https://github.com/user-attachments/assets/f420d847-9672-43ba-a8e8-fe042a9f8b1b" />
+
+<img width="1135" height="661" alt="Screenshot 2026-12-18 092254" src="https://github.com/user-attachments/assets/2c232785-250f-4064-93bc-0144bbb25d10" />
+
+
+**Insights**
+1. A total of 99 patients are recorded in the dataset.
+2. 28 patients are active, 10 are discharged and 8 have pending extensions.
+3. 6 patients require authorization attention.
+4. 12 patients have extension cases.
+5. The stay-status chart shows that most patients are currently admitted.
+6. Insurance and authorization charts help compare patients across different categories.
+7. The LOS chart helps compare actual hospital stay with approved days.
 
 
 **Result**
